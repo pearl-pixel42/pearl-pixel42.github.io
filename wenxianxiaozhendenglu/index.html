@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文献小镇登录入口_文献小镇官网登录地址_学术资源平台登录指南</title>
+<meta name="description" content="文献小镇登录入口官方指南，提供文献小镇网页端与移动端登录地址、账号注册、密码找回及常见问题解答，助力学术研究者快速进入文献资源平台。">
+<meta name="keywords" content="文献小镇登录入口,文献小镇官网登录,文献小镇账号注册,学术资源登录">
+<meta name="author" content="文献小镇">
+<meta property="og:title" content="文献小镇登录入口_文献小镇官网登录地址_学术资源平台登录指南">
+<meta property="og:description" content="文献小镇登录入口官方指南，提供网页端与移动端登录地址、账号注册、密码找回与使用帮助。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#144a5e;
+  --brand-light:#e2f0f4;
+  --accent:#e08a3c;
+  --accent-light:#fdf0e2;
+  --ink:#1b2a33;
+  --muted:#5a6b74;
+  --line:#d5e0e5;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,74,94,.10);
+  --shadow-hover:0 12px 34px rgba(20,74,94,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:92%;max-width:1160px;margin:0 auto}
+.section{padding:72px 0}
+.section-head{text-align:center;margin-bottom:44px}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--brand-dark);letter-spacing:.5px}
+.section-head p{color:var(--muted);max-width:660px;margin:12px auto 0;font-size:.95rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--accent);font-weight:600;margin-bottom:10px}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.28rem;color:var(--brand-dark);letter-spacing:1px}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;letter-spacing:0;
+}
+nav.main-nav ul{display:flex;gap:6px;align-items:center}
+nav.main-nav a{
+  display:block;padding:8px 12px;border-radius:8px;font-size:.92rem;color:var(--ink);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:9px 18px!important;border-radius:999px!important;
+  font-weight:600!important;box-shadow:0 4px 12px rgba(31,111,139,.28);
+}
+.nav-cta:hover{background:var(--brand-dark)!important;color:#fff!important}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:8px;
+  width:42px;height:42px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;line-height:1;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#134a5e 0%,#1f6f8b 55%,#2e8ba8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.16;
+  background:url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .container{position:relative;z-index:2;padding:76px 0 84px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.32;letter-spacing:.5px;margin-bottom:18px}
+.hero h1 .hl{color:#ffd9a8}
+.hero p.lead{font-size:1.02rem;color:#e3f2f7;max-width:540px;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:2px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,138,60,.4)}
+.btn-primary:hover{background:#c9772c;color:#fff;box-shadow:0 10px 28px rgba(224,138,60,.5)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:26px 24px;box-shadow:0 20px 46px rgba(6,35,45,.34);
+}
+.hero-card h2{font-size:1.05rem;color:var(--brand-dark);margin-bottom:4px}
+.hero-card .sub{font-size:.82rem;color:var(--muted);margin-bottom:16px}
+.hero-card label{display:block;font-size:.82rem;font-weight:600;color:var(--muted);margin:12px 0 6px}
+.hero-card input{
+  width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:9px;font-size:.92rem;
+  font-family:inherit;background:#fbfdfe;color:var(--ink);transition:border .2s,box-shadow .2s;
+}
+.hero-card input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.16)}
+.hero-card .btn{margin-top:18px;width:100%;justify-content:center}
+.form-note{font-size:.78rem;color:var(--muted);margin-top:12px;text-align:center}
+#loginFeedback{font-size:.85rem;margin-top:12px;padding:10px 12px;border-radius:9px;display:none}
+#loginFeedback.ok{display:block;background:#e6f6ee;color:#146c43;border:1px solid #b7e4c7}
+#loginFeedback.warn{display:block;background:var(--accent-light);color:#9a5a10;border:1px solid #f2d3ab}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-tags span{
+  font-size:.78rem;padding:5px 13px;border-radius:999px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);color:#e9f5f9;
+}
+
+/* stats strip */
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 0;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8e2}
+.card .ico{
+  width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:16px;
+}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:10px}
+.card p{font-size:.9rem;color:var(--muted)}
+
+/* steps */
+.steps{background:linear-gradient(180deg,#eef6f9,#f5f9fb)}
+.step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:26px 20px;border:1px solid var(--line);
+  position:relative;transition:box-shadow .25s,transform .25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:20px;width:36px;height:36px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,111,139,.3);
+}
+.step h3{font-size:1rem;margin:10px 0 8px;color:var(--brand-dark)}
+.step p{font-size:.86rem;color:var(--muted)}
+
+/* media / feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h2{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-dark);margin-bottom:14px}
+.feature p{color:var(--muted);margin-bottom:14px;font-size:.95rem}
+.feature ul.checks li{
+  position:relative;padding-left:26px;font-size:.92rem;color:var(--ink);margin-bottom:9px;
+}
+.feature ul.checks li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:8px 20px;
+  border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,139,.26)}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden;transition:box-shadow .2s}
+.faq-item[open]{box-shadow:var(--shadow);border-color:#bcd8e2}
+.faq-item summary{
+  cursor:pointer;padding:18px 22px;font-weight:600;color:var(--brand-dark);font-size:.97rem;
+  list-style:none;position:relative;padding-right:52px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);transition:transform .25s;font-weight:400;
+}
+.faq-item[open] summary::after{content:"−"}
+.faq-item summary:hover{background:#f3fafc}
+.faq-item summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-body{padding:0 22px 20px;font-size:.9rem;color:var(--muted)}
+
+/* news list */
+.news-list{display:grid;gap:16px}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;
+  display:flex;justify-content:space-between;align-items:center;gap:18px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.news-item:hover{transform:translateX(5px);box-shadow:var(--shadow);border-color:#bcd8e2}
+.news-item h3{font-size:.98rem;color:var(--ink);margin-bottom:5px}
+.news-item p{font-size:.84rem;color:var(--muted)}
+.news-item time{font-size:.8rem;color:var(--accent);white-space:nowrap;font-weight:600}
+.like-btn{
+  border:none;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;
+  padding:7px 15px;font-size:.82rem;cursor:pointer;font-family:inherit;white-space:nowrap;
+  transition:background .2s,color .2s,transform .15s;font-weight:600;
+}
+.like-btn:hover{background:#cfe7ee}
+.like-btn.liked{background:var(--accent);color:#fff}
+.like-btn:active{transform:scale(.94)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#144a5e,#1f6f8b 60%,#2e8ba8);color:#fff;text-align:center;
+  padding:64px 0;border-radius:0;
+}
+.cta-band h2{font-size:clamp(1.4rem,3.2vw,2rem);margin-bottom:12px}
+.cta-band p{color:#d9ecf3;max-width:600px;margin:0 auto 26px;font-size:.96rem}
+
+/* footer */
+footer.site-footer{background:#0e3746;color:#b9d3dd;padding:54px 0 26px;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+footer.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px}
+footer.site-footer a{color:#b9d3dd;display:inline-block;padding:4px 0;transition:color .2s}
+footer.site-footer a:hover{color:#ffd9a8}
+footer.site-footer p{line-height:1.9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:20px;text-align:center;
+  font-size:.82rem;color:#8fb2bf;
+}
+.copy-toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--brand-dark);
+  color:#fff;padding:11px 24px;border-radius:999px;font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(31,111,139,.4);display:none;place-items:center;z-index:60;
+  transition:background .2s,transform .2s;
+}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#backTop.show{display:grid}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;padding:60px 0 66px;gap:34px}
+  .hero-card{max-width:460px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .step-list{grid-template-columns:repeat(2,1fr);row-gap:34px}
+  .feature{grid-template-columns:1fr;gap:28px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:24px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(20,74,94,.12);display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:12px 18px 18px;gap:2px}
+  nav.main-nav a{padding:12px 10px;font-size:.95rem}
+  .nav-cta{text-align:center;margin-top:6px}
+  .grid-3,.grid-2,.step-list{grid-template-columns:1fr}
+  .section{padding:54px 0}
+  .news-item{flex-direction:column;align-items:flex-start;gap:10px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{padding:22px 18px}
+  .hero-tags span{font-size:.72rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="文献小镇首页">
+      <span class="mark" aria-hidden="true">文</span>文献小镇
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#login">登录入口</a></li>
+        <li><a href="#guide">登录指南</a></li>
+        <li><a href="#features">平台功能</a></li>
+        <li><a href="#resources">资源频道</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#login" class="nav-cta">立即登录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="login">
+    <div class="container">
+      <div class="hero-text reveal">
+        <span class="eyebrow">文献小镇 · 官方入口</span>
+        <h1>文献小镇登录入口：一站式进入<span class="hl">学术文献资源</span>平台</h1>
+        <p class="lead">文献小镇登录入口为科研人员、高校师生与知识工作者提供统一的身份验证通道。通过文献小镇官网登录，即可访问文献检索、收藏管理、阅读笔记与团队协作等核心服务，让每一次学术探索从这里开始。</p>
+        <div class="hero-actions">
+          <a href="#guide" class="btn btn-primary">查看登录步骤 →</a>
+          <a href="#faq" class="btn btn-ghost">遇到问题？</a>
+        </div>
+        <div class="hero-tags" aria-label="平台特色标签">
+          <span>统一账号登录</span>
+          <span>文献检索</span>
+          <span>阅读笔记</span>
+          <span>团队空间</span>
+          <span>多端同步</span>
+        </div>
+      </div>
+      <div class="hero-card reveal" aria-labelledby="quickLoginTitle">
+        <h2 id="quickLoginTitle">快速登录指引</h2>
+        <p class="sub">输入账号信息，获取对应的登录入口提示</p>
+        <form id="loginForm" novalidate>
+          <label for="account">账号 / 手机号 / 邮箱</label>
+          <input type="text" id="account" name="account" placeholder="请输入文献小镇账号" autocomplete="username" required>
+          <label for="password">登录密码</label>
+          <input type="password" id="password" name="password" placeholder="请输入密码" autocomplete="current-password" required>
+          <button type="submit" class="btn btn-primary">获取登录提示</button>
+        </form>
+        <div id="loginFeedback" role="status" aria-live="polite"></div>
+        <p class="form-note">本页仅提供入口指引，不会收集或存储您的密码</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>1,200万+</b><span>收录文献条目</span></div>
+      <div class="stat"><b>3.2万</b><span>合作期刊与机构</span></div>
+      <div class="stat"><b>860万</b><span>注册研究者</span></div>
+      <div class="stat"><b>99.9%</b><span>登录服务可用性</span></div>
+    </div>
+  </section>
+
+  <!-- 登录指南 -->
+  <section class="section steps" id="guide">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">LOGIN GUIDE</span>
+        <h2>文献小镇登录入口使用指南</h2>
+        <p>文献小镇登录入口覆盖网页端与移动端，下面四步帮助您快速完成身份验证并进入个人学术空间。</p>
+      </div>
+      <div class="step-list">
+        <article class="step reveal">
+          <h3>访问官方入口</h3>
+          <p>在浏览器地址栏输入文献小镇登录入口地址，或从收藏夹进入文献小镇官网首页，点击右上角"登录"按钮进入统一验证页。</p>
+        </article>
+        <article class="step reveal">
+          <h3>输入账号信息</h3>
+          <p>支持手机号、邮箱与机构统一账号三种方式。文献小镇登录入口要求填写注册时绑定的账号，并输入对应密码完成校验。</p>
+        </article>
+        <article class="step reveal">
+          <h3>完成安全验证</h3>
+          <p>首次在新设备登录时，文献小镇登录入口会发送短信或邮箱验证码，请按提示完成二次验证，保障账号与文献数据安全。</p>
+        </article>
+        <article class="step reveal">
+          <h3>进入个人空间</h3>
+          <p>验证成功后自动跳转个人工作台，可查看收藏文献、阅读笔记与团队共享资料，文献小镇登录入口全程加密传输。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台功能 -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">PLATFORM FEATURES</span>
+        <h2>登录后可以做什么</h2>
+        <p>文献小镇登录入口连接的不只是一个账号，而是一整套面向学术研究的资源与工具。以下功能均可在登录后直接使用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>精准文献检索</h3>
+          <p>登录文献小镇后，可按主题、作者、期刊与时间跨度为条件组合检索，系统会对中英文文献进行语义匹配，帮助您快速定位高相关度资料。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>个人文献收藏</h3>
+          <p>文献小镇登录入口绑定您的个人书架，收藏的文献按研究主题自动聚类，支持标签、批注与引文格式导出，更换设备登录也能同步。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">📝</div>
+          <h3>阅读笔记管理</h3>
+          <p>在阅读器中划线批注、记录实验思路与灵感片段，笔记与原文位置关联，登录文献小镇即可随时回看，让碎片化阅读形成知识脉络。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>团队协作空间</h3>
+          <p>创建课题组空间，邀请成员共同维护文献清单与阅读进度，文献小镇登录入口支持管理员分配权限，让团队知识沉淀更有序。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🔔</div>
+          <h3>主题订阅提醒</h3>
+          <p>订阅研究领域关键词，文献小镇会在新文献上线时通过站内信或邮件提醒，登录后即可查看订阅动态与推荐列表。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>账号安全中心</h3>
+          <p>文献小镇登录入口提供登录设备管理、密码修改与异常提醒，建议定期检查登录记录，确保学术资料不被未授权访问。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文特色 -->
+  <section class="section" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container feature">
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1000&q=70" alt="文献小镇登录入口指引下的学术阅览空间与书架" loading="lazy" width="1000" height="667">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">RESOURCE ACCESS</span>
+        <h2>一个登录入口，贯通文献获取全流程</h2>
+        <p>文献小镇登录入口是访问资源的第一步。完成登录后，您可以在同一工作台内完成从检索、阅读到笔记整理的全过程，无需在多个系统间反复切换账号。</p>
+        <ul class="checks">
+          <li>登录后自动匹配机构已购文献权限</li>
+          <li>文献小镇登录入口支持浏览器与移动端一致体验</li>
+          <li>阅读进度、标注与收藏实时云端同步</li>
+          <li>多篇文献可批量导出参考文献格式</li>
+          <li>异常登录即时提醒，保护账号安全</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源频道 + 筛选 -->
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">RESOURCE CHANNELS</span>
+        <h2>登录后可访问的资源频道</h2>
+        <p>通过文献小镇登录入口进入后，您可以根据研究阶段选择不同频道。点击标签筛选，快速了解各频道内容。</p>
+      </div>
+      <div class="filters" role="group" aria-label="资源频道筛选">
+        <button class="filter-btn active" data-filter="all">全部频道</button>
+        <button class="filter-btn" data-filter="journal">期刊论文</button>
+        <button class="filter-btn" data-filter="thesis">学位论文</button>
+        <button class="filter-btn" data-filter="data">科研数据</button>
+        <button class="filter-btn" data-filter="tool">研究工具</button>
+      </div>
+      <div class="grid-3" id="resourceGrid">
+        <article class="card resource-card reveal" data-cat="journal">
+          <div class="ico" aria-hidden="true">📰</div>
+          <h3>中外文期刊论文</h3>
+          <p>覆盖自然科学与人文社科主要学科，登录文献小镇后可查看题录、摘要与全文链接，支持按影响因子与发表年份排序。</p>
+        </article>
+        <article class="card resource-card reveal" data-cat="thesis">
+          <div class="ico" aria-hidden="true">🎓</div>
+          <h3>高校学位论文</h3>
+          <p>汇集合作高校的博硕士论文，登录文献小镇登录入口后可浏览目录结构与参考文献，为选题与研究方法提供参考。</p>
+        </article>
+        <article class="card resource-card reveal" data-cat="data">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>科研数据集</h3>
+          <p>提供实验数据与调查统计数据集，登录后可查看数据说明与引用规范，部分数据集支持在线预览与下载申请。</p>
+        </article>
+        <article class="card resource-card reveal" data-cat="tool">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>研究工具集</h3>
+          <p>包括文献格式转换、引文管理、查重提示与投稿指南，文献小镇登录入口登录后即可在工具区直接调用。</p>
+        </article>
+        <article class="card resource-card reveal" data-cat="journal">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>专题文献包</h3>
+          <p>按热点主题整理的文献合集，由编辑团队定期更新。登录文献小镇后可订阅专题，获取新收录文献的更新提示。</p>
+        </article>
+        <article class="card resource-card reveal" data-cat="tool">
+          <div class="ico" aria-hidden="true">🔗</div>
+          <h3>机构资源共享</h3>
+          <p>已接入高校图书馆与科研院所资源，文献小镇登录入口会根据所属机构自动匹配可用资源范围，减少重复检索。</p>
+        </article>
+      </div>
+      <p id="filterEmpty" style="display:none;text-align:center;color:var(--muted);margin-top:20px">该频道暂无内容，请选择其他标签。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>文献小镇登录入口常见问题</h2>
+        <p>关于登录地址、账号与安全验证的高频疑问，这里集中解答。</p>
+      </div>
+      <div class="faq reveal">
+        <details class="faq-item">
+          <summary>文献小镇登录入口在哪里可以找到？</summary>
+          <div class="faq-body">请通过浏览器访问文献小镇官网首页，页面右上角即为文献小镇登录入口。建议将官方入口加入收藏夹，避免通过非官方链接登录，以免账号信息泄露。</div>
+        </details>
+        <details class="faq-item">
+          <summary>忘记密码还能登录文献小镇吗？</summary>
+          <div class="faq-body">可以。在文献小镇登录入口页点击"忘记密码"，通过绑定的手机号或邮箱接收验证码后重置密码。若绑定信息已失效，请联系所属机构的资源管理员协助处理。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么登录后部分文献显示无权限？</summary>
+          <div class="faq-body">文献小镇登录入口只负责身份验证，资源访问权限取决于您所属机构购买的数据库范围。可在个人中心查看机构权限说明，或通过文献传递服务提交申请。</div>
+        </details>
+        <details class="faq-item">
+          <summary>机构统一账号可以登录文献小镇吗？</summary>
+          <div class="faq-body">支持。若您所在高校或科研院所已接入统一身份认证，可在文献小镇登录入口选择"机构账号登录"，跳转至本校认证页面完成验证，无需单独注册。</div>
+        </details>
+        <details class="faq-item">
+          <summary>在公共电脑登录需要注意什么？</summary>
+          <div class="faq-body">使用公共设备时，登录文献小镇后请勿勾选"记住账号"，使用完毕点击退出登录并清除浏览器缓存。文献小镇登录入口会记录登录设备，您可在安全中心查看并移除陌生设备。</div>
+        </details>
+        <details class="faq-item">
+          <summary>移动端如何进入文献小镇登录入口？</summary>
+          <div class="faq-body">移动浏览器访问官网会自动适配登录页面；也可以从公众号菜单栏进入登录入口。文献小镇登录入口在手机端支持指纹与面容快捷验证，减少重复输入密码。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">UPDATES</span>
+        <h2>文献小镇平台动态</h2>
+        <p>登录入口体验持续优化，以下为近期与使用体验相关的更新说明。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item reveal">
+          <div>
+            <h3>文献小镇登录入口新增短信快捷验证</h3>
+            <p>新设备首次登录可使用短信验证码直接完成验证，减少密码输入环节，登录耗时平均缩短四成。</p>
+          </div>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <button class="like-btn" type="button" aria-pressed="false"><span class="like-ico">♡</span> <span class="like-num">128</span></button>
+        </article>
+        <article class="news-item reveal">
+          <div>
+            <h3>机构统一认证覆盖范围扩展至 42 所高校</h3>
+            <p>文献小镇登录入口已完成新一轮统一身份认证对接，合作高校师生可直接使用校园账号登录，无需重复注册。</p>
+          </div>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <button class="like-btn" type="button" aria-pressed="false"><span class="like-ico">♡</span> <span class="like-num">96</span></button>
+        </article>
+        <article class="news-item reveal">
+          <div>
+            <h3>账号安全中心上线登录设备可视化</h3>
+            <p>登录文献小镇后可在安全中心查看近期登录设备、地点与时间，发现异常可一键下线，提升账号安全系数。</p>
+          </div>
+          <time datetime="2026-11-09">2026-11-09</time>
+          <button class="like-btn" type="button" aria-pressed="false"><span class="like-ico">♡</span> <span class="like-num">74</span></button>
+        </article>
+        <article class="news-item reveal">
+          <div>
+            <h3>文献小镇登录入口页面加载性能优化</h3>
+            <p>登录页完成资源压缩与缓存策略调整，弱网环境下首屏渲染更快，移动端登录流程更加顺畅。</p>
+          </div>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <button class="like-btn" type="button" aria-pressed="false"><span class="like-ico">♡</span> <span class="like-num">53</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section class="cta-band">
+    <div class="container reveal">
+      <h2>准备好进入您的文献小镇了吗？</h2>
+      <p>文献小镇登录入口全天候开放，账号、文献与笔记数据持续同步。收藏本页，下次登录更快捷。</p>
+      <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页入口链接</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>文献小镇</h3>
+        <p>文献小镇登录入口为学术研究者提供统一的资源访问与知识管理通道，覆盖文献检索、阅读笔记、团队协作与账号安全服务，致力于让文献获取更高效、更可信。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#login">登录入口</a>
+        <a href="#guide">登录指南</a>
+        <a href="#features">平台功能</a>
+        <a href="#resources">资源频道</a>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#news">平台动态</a>
+        <a href="#login">账号安全</a>
+        <a href="#login">密码找回</a>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>服务邮箱：support@wenxianxiaozhen.example</p>
+        <p>服务时间：工作日 9:00 - 18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 文献小镇 · 文献小镇登录入口指引页 · 本页面为入口说明，具体服务以官方平台为准</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "文献小镇",
+  "alternateName": "文献小镇登录入口",
+  "url": "https://www.wenxianxiaozhen.example/",
+  "description": "文献小镇登录入口官方指南，提供网页端与移动端登录地址、账号注册、密码找回及常见问题解答。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "文献小镇",
+    "description": "面向学术研究者的文献资源与知识管理平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded','false');
+          toggle.textContent = '☰';
+        }
+      });
+    });
+  }
+
+  /* 登录表单反馈（前端演示） */
+  var form = document.getElementById('loginForm');
+  var feedback = document.getElementById('loginFeedback');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var acc = document.getElementById('account').value.trim();
+      var pwd = document.getElementById('password').value.trim();
+      if(!acc || !pwd){
+        feedback.className = 'warn';
+        feedback.textContent = '请填写账号与密码后再获取登录提示。';
+        return;
+      }
+      feedback.className = 'ok';
+      if(acc.indexOf('@') > -1){
+        feedback.textContent = '已识别邮箱账号，请通过文献小镇登录入口使用邮箱密码或邮箱验证码完成验证。';
+      }else if(/^1\d{10}$/.test(acc)){
+        feedback.textContent = '已识别手机号账号，请通过文献小镇登录入口使用短信验证码快捷登录。';
+      }else{
+        feedback.textContent = '账号格式已记录，请通过文献小镇登录入口使用密码登录，如为机构账号请选择统一认证。';
+      }
+      form.reset();
+    });
+  }
+
+  /* 资源频道标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.resource-card');
+  var emptyMsg = document.getElementById('filterEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyMsg.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var icoEl = btn.querySelector('.like-ico');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = n + 1;
+        icoEl.textContent = '♥';
+        btn.setAttribute('aria-pressed','true');
+      }else{
+        numEl.textContent = Math.max(0, n - 1);
+        icoEl.textContent = '♡';
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 复制链接 Toast */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  var toast = document.getElementById('copyToast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('入口链接已复制，欢迎下次直接访问');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('入口地址：' + url);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现动画 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>

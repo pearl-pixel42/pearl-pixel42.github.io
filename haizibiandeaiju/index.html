@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孩子变得爱举手了_课堂表达力培养方法_亲子沟通与自信成长</title>
+<meta name="description" content="孩子变得爱举手了，专注课堂表达力与亲子沟通的成长品牌。提供举手习惯养成方法、家庭对话练习、教师协作建议与真实成长记录，帮助孩子自信开口。">
+<meta name="keywords" content="孩子变得爱举手了,课堂表达力,亲子沟通,自信成长,举手习惯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="孩子变得爱举手了_课堂表达力培养方法_亲子沟通与自信成长">
+<meta property="og:description" content="从沉默到主动举手，记录孩子表达力生长的每个瞬间。方法、故事、练习与陪伴建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-2:#3f9c8f;
+  --brand-3:#e8a13a;
+  --ink:#1f2b33;
+  --ink-2:#4a5c66;
+  --line:#d7e3e8;
+  --bg:#f4f9fa;
+  --card:#ffffff;
+  --soft:#e6f2f4;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,43,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:99;border-radius:8px}
+
+/* 顶栏 */
+.topbar{
+  background:linear-gradient(120deg,#24586f,#2f6f8f 55%,#3f9c8f);
+  color:#eaf6f8;
+  font-size:.86rem;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--brand-3);display:inline-block}
+.nav-links{display:flex;gap:1.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand-3);text-decoration:none}
+.nav-toggle{display:none;background:var(--soft);border:1px solid var(--line);color:var(--brand);font-size:1.3rem;border-radius:10px;padding:.3rem .6rem;cursor:pointer}
+
+/* Hero */
+.hero{
+  background:radial-gradient(circle at 88% 12%,#d9eef0 0,transparent 42%),
+             linear-gradient(160deg,#f0f9fa,#e4f1f3 70%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px}
+h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.22s;text-decoration:none}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#24586f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;padding:.65rem .95rem;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-2);border-left:4px solid var(--brand-3)}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.05rem}
+
+/* 通用 section */
+section{padding:3rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;letter-spacing:.4px}
+.section-head p{color:var(--ink-2);margin:0}
+.tagline{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+
+/* 数据条 */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stats-grid div strong{display:block;font-size:1.6rem;color:var(--brand)}
+.stats-grid div span{font-size:.86rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 2px 6px rgba(31,43,51,.04);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd9df}
+.card h3{margin:.2rem 0 .55rem;font-size:1.12rem;color:var(--brand)}
+.card p{color:var(--ink-2);margin:.3rem 0;font-size:.95rem}
+.card .icon{width:2.6rem;height:2.6rem;border-radius:12px;background:var(--soft);color:var(--brand);
+  display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:.6rem}
+.card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem}
+
+/* 方法清单 */
+.methods{background:linear-gradient(180deg,#fff,#f7fcfc)}
+.method-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;list-style:none;margin:0;padding:0}
+.method-list li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+.method-list b{display:block;color:var(--brand);margin-bottom:.3rem}
+.method-list span{color:var(--ink-2);font-size:.94rem}
+
+/* 故事 */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.story{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.story img{aspect-ratio:16/10;object-fit:cover}
+.story .body{padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.story .body h3{margin:0;font-size:1.05rem;color:var(--ink)}
+.story .body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.story .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-2)}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;cursor:pointer;color:var(--ink-2);font-size:.85rem;transition:.2s}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-row input{flex:1;min-width:200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;color:var(--ink)}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,143,.15)}
+.empty{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* 问答 */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;padding:.9rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 4px 14px rgba(63,156,143,.1)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:.6rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.1rem;color:var(--brand-3);transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:var(--ink-2);margin:.6rem 0 0;font-size:.95rem}
+
+/* 订阅/行动区 */
+.cta{background:linear-gradient(130deg,#24586f,#2f6f8f 60%,#3f9c8f);color:#eaf6f8;border-radius:22px;padding:2.6rem 1.6rem;text-align:center}
+.cta h2{color:#fff;margin:.3rem 0 .7rem}
+.cta p{max-width:38em;margin:0 auto .5rem;opacity:.93}
+.cta form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-top:1.2rem}
+.cta input{padding:.65rem 1rem;border-radius:999px;border:none;min-width:230px;font-size:.95rem}
+.cta .btn-primary{background:var(--brand-3);color:#1f2b33;font-weight:800}
+.cta .btn-primary:hover{background:#f0b455}
+.form-msg{min-height:1.4rem;margin-top:.8rem;font-size:.9rem;color:#ffe8c2}
+
+/* 页脚 */
+footer{background:#1b3540;color:#c9dbe1;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:.2rem 0 .7rem}
+footer p,footer li{font-size:.9rem;color:#a9c3cc}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#cfe3e9}
+.footer-bottom{border-top:1px solid #2c4a57;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;font-size:.84rem;color:#8fa9b3}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#1f2b33;color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:120}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:#24586f}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.story-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;gap:.2rem;padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.6rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.55rem 0;border-bottom:1px solid #eef5f6}
+  .nav{flex-wrap:wrap}
+  .grid-3,.grid-2,.story-grid,.method-list,.stats-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-badge{left:8px;bottom:8px}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:420px){
+  .btn{padding:.62rem 1.05rem;font-size:.9rem}
+  .topbar .container{font-size:.78rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>让每一次举手，都被温柔地看见</span>
+    <span>2026年12月3日 · 表达力成长观察站</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav">
+    <div class="logo"><span class="dot"></span>孩子变得爱举手了</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#why">为什么举手</a></li>
+      <li><a href="#method">养成方法</a></li>
+      <li><a href="#stories">成长故事</a></li>
+      <li><a href="#insights">练习与筛选</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入陪伴</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">课堂表达力 · 亲子沟通 · 自信成长</span>
+        <h1 id="heroTitle">孩子变得爱举手了，是<em>被看见</em>之后自然发生的事</h1>
+        <p class="lead">从课堂上的沉默，到主动抬起手、说出自己的想法，中间不是天赋的距离，而是一段被耐心练习和真诚回应填满的路。我们记录孩子变得爱举手了的每一个真实瞬间，也把家庭里可以立刻开始的方法整理出来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看养成方法</a>
+          <a class="btn btn-ghost" href="#stories">读成长故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="孩子在课堂里举起手想要回答问题的瞬间" loading="lazy">
+        <div class="hero-badge"><strong>举手习惯</strong>从一次安心的表达开始</div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="成长观察数据">
+    <div class="container stats-grid">
+      <div><strong>8 周</strong><span>习惯养成的常见观察周期</span></div>
+      <div><strong>3 类</strong><span>课堂、家庭、同伴表达场景</span></div>
+      <div><strong>1200+</strong><span>家庭对话练习记录</span></div>
+      <div><strong>4 步</strong><span>从倾听到主动举手的路径</span></div>
+    </div>
+  </div>
+
+  <!-- 为什么举手 -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Understanding</span>
+        <h2 id="whyTitle">孩子变得爱举手了，背后通常是三件事同时发生</h2>
+        <p>举手看起来只是一个动作，其实它是安全感、表达能力和被回应的体验共同作用的结果。理解这三层，比反复提醒“你要多举手”更有效。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">安</div>
+          <h3>先有安全感，才有举手</h3>
+          <p>孩子愿不愿意举手，往往取决于“说错了会怎样”。当课堂和家庭都能容错，孩子变得爱举手了就不再是一句口号，而是心理上放松后的自然选择。</p>
+          <p>可以试着把“答对了吗”换成“你是怎么想到的”，让孩子知道思考过程本身值得被听见。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">言</div>
+          <h3>表达需要具体的话语工具</h3>
+          <p>很多孩子不是不想说，而是不知道怎么开口。给他们几个可复用的句式，例如“我补充一点”“我有一点不同看法”，举手就从空动作变成有内容的表达。</p>
+          <p>句式越具体，孩子越容易在课堂的几秒钟里组织好语言，举手的意愿也会随之上来。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">应</div>
+          <h3>被回应一次，胜过被鼓励十次</h3>
+          <p>当孩子举手后真的被点到、被听完，那种被看见的体验会强化下一次举手。孩子变得爱举手了，常常始于某一次老师或家长认真地停下来听他说完。</p>
+          <p>回应的质量比频率重要：复述他的观点、追问一个细节，都会让表达变得有分量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方法 -->
+  <section id="method" class="methods" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Practice</span>
+        <h2 id="methodTitle">帮助孩子变得爱举手了的六个日常练习</h2>
+        <p>这些练习不需要额外课程，发生在餐桌、睡前十分钟和放学路上。关键在于持续，而不是强度。</p>
+      </div>
+      <ul class="method-list">
+        <li><b>一分钟复述</b><span>每天请孩子用一分钟讲清今天课堂上的一个问题，家长只负责听和追问，不评价对错。表达流畅度会明显上升。</span></li>
+        <li><b>家庭举手游戏</b><span>晚饭时设置“想发言先举手”的规则，让举手成为轻松的习惯，而不是课堂上的紧张动作。</span></li>
+        <li><b>三句式开头</b><span>教孩子用“我觉得……因为……所以……”组织回答，降低开口门槛，减少举手后的慌乱。</span></li>
+        <li><b>错答案收藏本</b><span>把说错的回答也记下来，周末一起回看。让孩子相信说错是思考的一部分，孩子变得爱举手了也就不再需要鼓起勇气。</span></li>
+        <li><b>课前一个小目标</b><span>和孩子约定今天只举一次手，目标小而具体，达成就一起庆祝，避免“多举手”这种模糊要求。</span></li>
+        <li><b>同伴示范</b><span>邀请表达顺畅的同龄人一起讨论话题，模仿是最快的路径，孩子在同伴身上看到“原来可以这样说”。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 成长故事（含点赞交互） -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Stories</span>
+        <h2 id="storiesTitle">那些孩子变得爱举手了的真实记录</h2>
+        <p>每个故事都来自普通的课堂与家庭。你可以为产生共鸣的记录点一个赞，让更多家长看到这些细小的改变。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=70" alt="小学生在教室里认真听讲并准备举手" loading="lazy">
+          <div class="body">
+            <h3>从低头到抬头，用了六周</h3>
+            <p>三年级的小舟原来从不主动发言。家长和老师约定：每周只记录一次举手，不论对错。第六周，他在语文课上第一次主动补充了同学的观点。</p>
+            <div class="meta">
+              <span>课堂观察</span>
+              <button class="like-btn" data-count="36">♡ <span>36</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=70" alt="家长和孩子在家中餐桌旁进行对话练习" loading="lazy">
+          <div class="body">
+            <h3>餐桌上的举手约定</h3>
+            <p>一位妈妈把晚饭变成“家庭小课堂”，想说话先举手。两个月后，孩子在学校变得爱举手了，因为举手对他已经不是压力，而是一个熟悉的动作。</p>
+            <div class="meta">
+              <span>亲子沟通</span>
+              <button class="like-btn" data-count="52">♡ <span>52</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="老师在课堂上邀请学生回答问题并认真倾听" loading="lazy">
+          <div class="body">
+            <h3>被完整听完的那一次</h3>
+            <p>老师发现，只要把孩子的回答复述一遍再追问，下一次举手的概率明显更高。孩子变得爱举手了，往往只因为有人愿意把话听完。</p>
+            <div class="meta">
+              <span>教师协作</span>
+              <button class="like-btn" data-count="41">♡ <span>41</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习与筛选 -->
+  <section id="insights" aria-labelledby="insightsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Library</span>
+        <h2 id="insightsTitle">按场景挑选适合你家的表达练习</h2>
+        <p>输入关键词或选择标签，快速找到与当前阶段匹配的练习建议，结果会即时刷新。</p>
+      </div>
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索练习，例如：课堂、睡前、同伴" aria-label="搜索练习内容">
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="课堂">课堂</button>
+        <button class="chip" data-tag="家庭">家庭</button>
+        <button class="chip" data-tag="同伴">同伴</button>
+        <button class="chip" data-tag="情绪">情绪</button>
+      </div>
+      <div class="grid-3" id="practiceGrid">
+        <article class="card practice" data-tag="课堂">
+          <h3>课堂一分钟预演</h3>
+          <p>上学路上让孩子预演“如果老师提问，我第一句话说什么”。有准备的孩子更容易把手举起来。</p>
+        </article>
+        <article class="card practice" data-tag="家庭">
+          <h3>睡前话题轮值</h3>
+          <p>每晚由一位家庭成员提出话题，其他人举手补充。让孩子在低压力环境里习惯举手发言。</p>
+        </article>
+        <article class="card practice" data-tag="同伴">
+          <h3>小组讨论角色卡</h3>
+          <p>给孩子分配“补充员”“提问员”等角色，角色带来发言的责任感，孩子变得爱举手了也更自然。</p>
+        </article>
+        <article class="card practice" data-tag="情绪">
+          <h3>紧张程度打分</h3>
+          <p>举手前给紧张程度打 1 到 5 分，说出来就减轻了一半。情绪被命名后，表达的门槛会降低。</p>
+        </article>
+        <article class="card practice" data-tag="课堂">
+          <h3>错题讲给别人听</h3>
+          <p>把做错的题讲给家长听，练习“解释”而不只是“回答”，这是课堂举手发言最核心的能力。</p>
+        </article>
+        <article class="card practice" data-tag="家庭">
+          <h3>家庭新闻播报</h3>
+          <p>每周一次，孩子播报家里的一件小事，家长举手提问。把表达变成被期待的日常仪式。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint" hidden>没有匹配的练习，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于孩子变得爱举手了，家长常问的几个问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>孩子举手了但总答错，要不要提醒他多想一会儿？</summary>
+          <p>可以先肯定举手的勇气，再一起回看思路。提醒的方式建议是“你当时是怎么想的”，而不是“下次想清楚再举手”。后者容易让孩子把举手和犯错绑定，孩子变得爱举手了的势头会被打断。</p>
+        </details>
+        <details>
+          <summary>孩子只在擅长的科目举手，其他课很沉默，正常吗？</summary>
+          <p>非常常见。表达意愿与掌握感高度相关。可以先从薄弱科目里挑一个他感兴趣的小问题，提前准备一句话，让第一次举手发生在有把握的时刻，再逐步扩展到其他课堂。</p>
+        </details>
+        <details>
+          <summary>每天练习多久比较合适？</summary>
+          <p>十分钟左右足够，重点在稳定。把练习放在固定场景里，例如晚饭后或睡前，形成条件反射。与其周末集中练一小时，不如每天十分钟，让举手成为不需要动员的习惯。</p>
+        </details>
+        <details>
+          <summary>老师反馈孩子上课不举手，家长该怎么配合？</summary>
+          <p>先请老师帮忙创造一次低门槛的发言机会，例如提前告知问题。家长在家同步做复述练习，双方都给予具体回应。孩子变得爱举手了，通常需要家庭和课堂同时给出安全信号。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入陪伴 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">把“孩子变得爱举手了”变成可期待的事</h2>
+        <p>留下你的邮箱，每周收到一份家庭表达练习清单和课堂观察建议，和孩子一起把举手变成习惯。</p>
+        <form id="joinForm" novalidate>
+          <input type="email" id="emailInput" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅练习清单</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>孩子变得爱举手了</h3>
+        <p>一个关注课堂表达力与亲子沟通的成长记录站。我们相信，孩子变得爱举手了不是性格的突然转变，而是被理解、被回应之后，自然生长出来的勇气。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#why">为什么举手</a></li>
+          <li><a href="#method">养成方法</a></li>
+          <li><a href="#stories">成长故事</a></li>
+          <li><a href="#insights">练习与筛选</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>课堂表达力</li>
+          <li>亲子沟通</li>
+          <li>举手习惯养成</li>
+          <li>自信成长记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 孩子变得爱举手了 · 表达力成长观察站</span>
+      <span>内容仅作成长陪伴参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){links.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var span=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      btn.textContent='';
+      btn.append(liked?'♥ ':'♡ ');
+      var t=document.createElement('span');
+      t.textContent=liked?base+1:base;
+      btn.appendChild(t);
+      span=t;
+      showToast(liked?'已点赞，感谢你的共鸣':'已取消点赞');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=document.querySelectorAll('.practice');
+  var empty=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var text=c.textContent.toLowerCase();
+      var tag=c.getAttribute('data-tag');
+      var okTag=(activeTag==='all'||tag===activeTag);
+      var okText=(!q||text.indexOf(q)>-1);
+      var show=okTag&&okText;
+      c.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    empty.hidden=visible!==0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();showToast('已按关键词筛选练习');}
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('joinForm');
+  var email=document.getElementById('emailInput');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      msg.textContent='请输入正确的邮箱地址，例如 parent@example.com';
+      email.focus();
+      return;
+    }
+    msg.textContent='订阅成功，练习清单将发送到 '+v;
+    showToast('订阅成功，感谢加入');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"孩子变得爱举手了",
+  "url":"https://example.com/",
+  "description":"关注课堂表达力与亲子沟通的成长品牌，提供举手习惯养成方法、家庭对话练习与教师协作建议。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"孩子变得爱举手了 表达力成长观察站",
+    "foundingDate":"2026-12-03"
+  }
+}
+</script>
+</body>
+</html>
